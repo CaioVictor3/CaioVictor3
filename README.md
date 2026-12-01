@@ -1,56 +1,124 @@
+
 <div align="center">
-    <img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=77&color=gradient"/>
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient"/>
 </div>
 
 <div align="center">
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bitcount+Grid+Single&pause=1000&color=00F7CE&center=true&vCenter=true&width=600&height=100&size=35&lines=Hello+World!;Meu+nome+%C3%A9+Caio+Victor;Bem-vindo+ao+meu+perfil+!;Desenvolvedor+Front-End" alt="Typing SVG" /></a>
+    <a href="https://git.io/typing-svg">
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7CE&center=true&vCenter=true&width=650&height=100&size=28&lines=Hello%2C+World!;Meu+nome+%C3%A9+Caio+Victor;Software+Developer;Full+Stack+%26+AI+Enthusiast" alt="Typing SVG"/>
+    </a>
 </div>
 
 <br>
-<details open>
-    <summary  align="center"><h2> <img src="https://camo.githubusercontent.com/e6733dc875a6a93407349aeb14b502a16750420d342e92c7d3f1f287fa4a828e/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f33662f37652f34652f33663765346566663763393665396665346238623462316666336637626462352e676966" width="35.98px"> Sobre mim </h2></summary>
-    <p align="center"> Desenvolvedor Full Stack e entusiasta de TI, apaixonado por criar experiências digitais únicas. </p>
-    <img align="right" alt="GIF" src="./img/gif/Web.Dev.gif" width="35%" height="45%" style="border: 2px solid transparent; border-radius: 20px;"/>
-    <h3> <img alt="GIF" src="https://github.com/user-attachments/assets/f9591a1c-d1b5-4de9-b69f-6f01f7e07fdf" width="25px" />  Um pouco mais de detalhe: </h3>
-    <ul>
-        <li><a><img alt="GIF" src="https://github.com/user-attachments/assets/8bacf7d5-26da-4caa-8803-303b4165e80b" width="30px"/>&nbsp; Tecnologia e Desenvolvimento de Softwares </a></li><br>
-        <li><a><img alt="GIF" src="https://github.com/user-attachments/assets/0d2e2fd5-77ce-404c-83f5-ff4bb5b498f2" width="30px" />&nbsp; Atuo com desenvolvimento web com HTML, CSS, JavaScript, Vue.js, Tailwind CSS, Angular, React, SQL e Firebase, além de integração com APIs. </a></li><br>
-        <li><a><img alt="GIF" src="https://github.com/user-attachments/assets/dfe0d835-441a-4596-a593-ab9fb10e3e5e" width="30px" />&nbsp; Em constante crescimento pessoal, aprimorando habilidades em desenvolvimento web e boas práticas de código limpo. </a></li><br>
-        <li><a><img alt="GIF" src="https://github.com/user-attachments/assets/89d5ccef-7a21-4c01-a608-9ce64d155356" width="40px" />&nbsp; Transformo ideias em experiências digitais, criando aplicações web funcionais, interativas e visualmente impactantes. </a></li><br>
-    </ul>
-<br>
-</details>
-
-<br>
 
 <details open>
-<summary align="center"><h2><img alt="GIF" src="https://github.com/user-attachments/assets/0490c688-f4a9-4d1c-8aaf-d186c1b291c9" width="35px" > Tech Stack </h2></summary>
-<br>
-    <a href="https://ru.wikipedia.org/wiki/HTML" target="_blank"> <img alt="HTML" height="42px"  src="img/tech/html.svg" /></a>
-    <a href="https://ru.wikipedia.org/wiki/CSS" target="_blank"> <img alt="CSS" height="42px"  src="img/tech/css.svg" /></a>
-    <a href="#" target="_blank"> <img alt="Javascript" height="42px" src="https://techstack-generator.vercel.app/js-icon.svg" /></a>
-    <a href="https://tailwindcss.com/" target="_blank"> <img alt="tailwindcss" height="42px" src="img/tech/tailwindcss-2.svg" /></a>
-    <a href="#" target="_blank"> <img alt="vitejs" height="42px" src="img/tech/vitejs-original.svg" /></a>
-    <a href="https://angular.io/" target="_blank"> <img alt="Angular" height="42px" src="https://www.vectorlogo.zone/logos/angular/angular-icon.svg" /></a>
-    <a href="https://www.typescriptlang.org/" target="_blank"> <img alt="Typerscript" height="42px" src="https://techstack-generator.vercel.app/ts-icon.svg" /></a>
-    <a href="https://react.dev/" target="_blank"> <img alt="React" height="42px" src="https://techstack-generator.vercel.app/react-icon.svg" /></a>
-    <a href="https://www.mysql.com/" target="_blank"> <img alt="mysql" height ="42px"  src="https://techstack-generator.vercel.app/mysql-icon.svg" /></a>
-    <a href="https://git-scm.com/" target="_blank"> <img alt="git" height ="42px"  src="img/tech/git-original-1.svg" /></a>
-    <a href="https://github.com/" target="_blank"> <img alt="Github" height ="50px"  src="img/tech/github.svg" /></a>
-    <a href="https://firebase.google.com/" target="_blank"> <img alt="Firebase" height="42px" src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" /></a>
-</details>
-
-<br>
-
-<details open>
-<summary align="center"><h2> <img alt="GIF" src="./Image//statistics.gif" width="25px"> Profile Statistics </h2></summary>
-  <div align="center">
-    <img height="192px" alt="CaioVictor3's Top Languages GitHub" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioVictor3&theme=transparent&title_color=84C2C0&color=E3E3E3&text_color=DEDEDE&hide_border=true&text_bold=true&layout=compact"weight=41% height="192px"/>
-      <img height="192px" src="https://github-readme-stats.vercel.app/api?username=CaioVictor3&theme=transparent&rank_icon=github&title_color=84C2C0&color=E3E3E3&text_color=DEDEDE&hide_border=true&custom_title=GitHub⠀Stats&show_icons=true"/>
-  </div> 
- <br>
-</details>
+<summary align="center">
+    <h2>👨‍💻 Sobre mim</h2>
+</summary>
 
 <div align="center">
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=86&color=gradient&descAlign=61&fontAlign=50&fontAlignY=50&section=footer&reversal"/>
+    <p>
+        Desenvolvedor de Software e estudante de Engenharia de Software,
+        apaixonado por tecnologia, arquitetura de sistemas e desenvolvimento
+        de soluções que transformam ideias em produtos reais.
+    </p>
+</div>
+
+<img align="right" alt="Coding GIF" width="35%" src="./img/gif/Web.Dev.gif"/>
+
+### 🚀 Um pouco mais sobre mim:
+
+- 🎓 Graduando em Engenharia de Software, com conclusão prevista para dezembro de 2026.
+- 💻 Desenvolvedor Full Stack, com experiência em aplicações web e integração de sistemas corporativos.
+- ⚙️ Atuação com Angular, C#/.NET, APIs REST e arquitetura backend.
+- 🤖 Entusiasta de Inteligência Artificial, LLMs, agentes autônomos e sistemas RAG.
+- 🧠 Experiência com LangChain, CrewAI, LangGraph e integração com modelos da OpenAI.
+- 🗄️ Conhecimentos em modelagem de dados, SQL Server e MySQL.
+- 🔍 Interesse em arquitetura de software, Clean Code, boas práticas e soluções escaláveis.
+- 🚀 Sempre explorando novas tecnologias e desenvolvendo soluções inovadoras.
+
+<br>
+</details>
+
+<br>
+
+<details open>
+<summary align="center">
+    <h2>🛠️ Tech Stack</h2>
+</summary>
+
+### Frontend
+<div align="center">
+    <img height="45" src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,vite,tailwind"/>
+</div>
+
+### Backend
+<div align="center">
+    <img height="45" src="https://skillicons.dev/icons?i=cs,dotnet,java,python"/>
+</div>
+
+### Artificial Intelligence
+<div align="center">
+    <img height="45" src="https://skillicons.dev/icons?i=python,openai"/>
+</div>
+
+**Frameworks e tecnologias:**
+- LangChain
+- CrewAI
+- LangGraph
+- RAG (Retrieval-Augmented Generation)
+- ChromaDB, Pinecone e Weaviate
+- OpenAI API e Prompt Engineering
+- Embeddings e Semantic Search
+
+### Databases & Tools
+<div align="center">
+    <img height="45" src="https://skillicons.dev/icons?i=mysql,postgres,git,github,docker,vscode,visualstudio"/>
+</div>
+
+**Outras tecnologias:** SQL Server, REST APIs, Scrum e Kanban.
+
+</details>
+
+<br>
+
+<details open>
+<summary align="center">
+    <h2>📊 GitHub Statistics</h2>
+</summary>
+
+<div align="center">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CaioVictor3&show_icons=true&theme=transparent&title_color=00F7CE&icon_color=00F7CE&text_color=DEDEDE&hide_border=true&rank_icon=github"/>
+
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioVictor3&layout=compact&theme=transparent&title_color=00F7CE&text_color=DEDEDE&hide_border=true"/>
+</div>
+
+<br>
+
+<div align="center">
+    <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=CaioVictor3&theme=transparent&hide_border=true&ring=00F7CE&fire=00F7CE&currStreakLabel=00F7CE"/>
+</div>
+
+</details>
+
+<br>
+
+<div align="center">
+    <h3>🤝 Let's connect!</h3>
+
+    <a href="https://github.com/CaioVictor3">
+        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    </a>
+    <a href="https://www.linkedin.com/">
+        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    </a>
+
+    <br><br>
+    <i>"Turning ideas into software, and possibilities into reality."</i>
+</div>
+
+<br>
+
+<div align="center">
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=footer"/>
 </div>
