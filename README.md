@@ -89,7 +89,6 @@
 
 <div align="center">
     <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CaioVictor3&show_icons=true&theme=transparent&title_color=00F7CE&icon_color=00F7CE&text_color=DEDEDE&hide_border=true&rank_icon=github"/>
-
     <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioVictor3&layout=compact&theme=transparent&title_color=00F7CE&text_color=DEDEDE&hide_border=true"/>
 </div>
 
@@ -103,16 +102,15 @@
 
 <br>
 
+
 <div align="center">
     <h3>🤝 Let's connect!</h3>
-
     <a href="https://github.com/CaioVictor3">
         <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
     </a>
-    <a href="https://www.linkedin.com/">
+    <a href="SEU_LINKEDIN" target="_blank">
         <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
     </a>
-
     <br><br>
     <i>"Turning ideas into software, and possibilities into reality."</i>
 </div>
