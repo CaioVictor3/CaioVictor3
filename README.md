@@ -18,7 +18,7 @@
 
 <div align="center">
     <p>
-        Desenvolvedor de Software e estudante de Engenharia de Software,
+        Engenheiro de Software,
         apaixonado por tecnologia, arquitetura de sistemas e desenvolvimento
         de soluções que transformam ideias em produtos reais.
     </p>
