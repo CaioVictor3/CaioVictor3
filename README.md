@@ -82,23 +82,33 @@
 
 <br>
 
+
 <details open>
 <summary align="center">
     <h2>📊 GitHub Statistics</h2>
 </summary>
 
+<br>
+
 <div align="center">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CaioVictor3&show_icons=true&theme=transparent&title_color=00F7CE&icon_color=00F7CE&text_color=DEDEDE&hide_border=true&rank_icon=github"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioVictor3&layout=compact&theme=transparent&title_color=00F7CE&text_color=DEDEDE&hide_border=true"/>
+    <img width="90%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats"/>
 </div>
 
 <br>
 
 <div align="center">
-    <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=CaioVictor3&theme=transparent&hide_border=true&ring=00F7CE&fire=00F7CE&currStreakLabel=00F7CE"/>
+    <img width="48%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repositories per Language"/>
+    <img width="48%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language"/>
+</div>
+
+<br>
+
+<div align="center">
+    <img width="90%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details"/>
 </div>
 
 </details>
+
 
 <br>
 
@@ -108,7 +118,7 @@
     <a href="https://github.com/CaioVictor3">
         <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
     </a>
-    <a href="SEU_LINKEDIN" target="_blank">
+    <a href="https://www.linkedin.com/in/caio-arantes/" target="_blank">
         <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
     </a>
     <br><br>
